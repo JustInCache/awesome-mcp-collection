@@ -182,6 +182,7 @@ Connect to your daily tools.
 | **Google Workspace** | [taylorwilsdon/google_workspace_mcp](https://github.com/taylorwilsdon/google_workspace_mcp) | ⭐ 300+ | Python | Calendar, Drive, Gmail, Docs, Sheets |
 | **Todoist** | Various | Community | TS | Task management integration |
 | **Taisly** 🎖️ | [taisly/agent](https://github.com/taisly/agent) | ⭐ 298 | JS | Publish and schedule short-form videos to TikTok, Instagram Reels, YouTube Shorts, X, and Facebook via remote OAuth or local MCP |
+| **Arteon Tools** 🎖️ | [arteontools.com/ai-assistants](https://arteontools.com/ai-assistants) | New | Remote | Unit conversion, word counts, readability, WCAG contrast and color formats. Endpoint `https://arteontools.com/mcp`, no API key |
 
 ### 💰 Finance & Fintech
 
