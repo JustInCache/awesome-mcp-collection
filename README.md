@@ -182,6 +182,7 @@ Connect to your daily tools.
 | **Google Workspace** | [taylorwilsdon/google_workspace_mcp](https://github.com/taylorwilsdon/google_workspace_mcp) | ⭐ 300+ | Python | Calendar, Drive, Gmail, Docs, Sheets |
 | **Todoist** | Various | Community | TS | Task management integration |
 | **Taisly** 🎖️ | [taisly/agent](https://github.com/taisly/agent) | ⭐ 298 | JS | Publish and schedule short-form videos to TikTok, Instagram Reels, YouTube Shorts, X, and Facebook via remote OAuth or local MCP |
+| **[Agent Desk](https://yellowstake.com/tools/agent-desk)** | [yellowstake/agent-desk](https://github.com/yellowstake/agent-desk) | — | JS | Checks if a US insurance lead can be called, autodialed or texted now, citing TCPA and state law. |
 
 ### 💰 Finance & Fintech
 
