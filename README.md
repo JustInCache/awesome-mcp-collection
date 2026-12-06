@@ -239,6 +239,7 @@ Mobile, desktop, and specialized platforms.
 | **Home Assistant** | [allenporter/mcp-server-home-assistant](https://github.com/allenporter/mcp-server-home-assistant) | ⭐ 400+ | Python | Smart home automation |
 | **Blender** | [ahujasid/blender-mcp](https://github.com/ahujasid/blender-mcp) | ⭐ 600+ | Python | 3D modeling and animation |
 | **Unity** | [CoderGamester/mcp-unity](https://github.com/CoderGamester/mcp-unity) | ⭐ 200+ | C# | Game development integration |
+| **threenative-sculpt-mcp** | [ThreeNativeHQ/threenative-sculpt-mcp](https://github.com/ThreeNativeHQ/threenative-sculpt-mcp) | New | TS | Gated tools turning a reference image into procedural Three.js source |
 
 ---
 
