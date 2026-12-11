@@ -189,7 +189,8 @@ Handle payments, trading, and financial data.
 
 | Server | Repo | Stars | Lang | Description |
 |--------|------|-------|------|-------------|
-| **Stripe** 🎖️ | [stripe/agent-toolkit](https://github.com/stripe/agent-toolkit) | ⭐ 800+ | Python/TS | Payments, subscriptions, invoices |
+| **Stripe** 🎖️ | [stripe/agent-toolkit](https://github.com/stripe/agent-toolkit) | ⭐ 800+ | Python/TS | Payments, subscriptions, invoices | | 
+| **Dark Money** | [jamesdamonstone/dark-money-mcp](https://github.com/jamesdamonstone/dark-money-mcp) | New | JS | Cashback shopping — store rates, member rewards |
 | **Polygon.io** 🎖️ | [polygon-io/mcp_polygon](https://github.com/polygon-io/mcp_polygon) | ⭐ 200+ | Python | Stock, forex, and crypto market data |
 | **Alpaca** | [laukikk/alpaca-mcp](https://github.com/laukikk/alpaca-mcp) | ⭐ 100+ | Python | Stock trading and portfolio management |
 | **CoinGecko** | Community | Various | TS | Cryptocurrency market data |
