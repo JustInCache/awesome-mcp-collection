@@ -1,14 +1,14 @@
 {
-  "last_updated": "2026-12-09T07:54:51Z",
+  "last_updated": "2026-12-10T10:57:46Z",
   "repository": "awesome-mcp-collection",
   "owner": "JustInCache",
   "visitors": {
-    "total": 38873,
-    "last_recorded": "2026-12-09T07:54:51Z"
+    "total": 38942,
+    "last_recorded": "2026-12-10T10:57:46Z"
   },
   "build": {
     "status": "passing",
-    "checked_at": "2026-12-09T07:54:51Z",
-    "uptime_days": 707
+    "checked_at": "2026-12-10T10:57:46Z",
+    "uptime_days": 708
   }
 }
