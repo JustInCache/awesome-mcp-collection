@@ -239,6 +239,7 @@ Mobile, desktop, and specialized platforms.
 | **Home Assistant** | [allenporter/mcp-server-home-assistant](https://github.com/allenporter/mcp-server-home-assistant) | ⭐ 400+ | Python | Smart home automation |
 | **Blender** | [ahujasid/blender-mcp](https://github.com/ahujasid/blender-mcp) | ⭐ 600+ | Python | 3D modeling and animation |
 | **Unity** | [CoderGamester/mcp-unity](https://github.com/CoderGamester/mcp-unity) | ⭐ 200+ | C# | Game development integration |
+| **DIYPets** | [smresponsibilities/diypets](https://github.com/smresponsibilities/diypets) | New | Rust | Desktop pet reactions, speech, toys, herds via local MCP |
 
 ---
 
