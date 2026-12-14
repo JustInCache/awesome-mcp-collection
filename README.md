@@ -173,6 +173,7 @@ Connect to your daily tools.
 
 | Server | Repo | Stars | Lang | Description |
 |--------|------|-------|------|-------------|
+| **awe** | [awehq/awe-mcp](https://github.com/awehq/awe-mcp) | New | Remote | Personal assistant MCP — memory, calendar, mail, files, reminders, browser errands (Streamable HTTP + OAuth at `https://mcp.awe.run/mcp`) |
 | **Slack** 🎖️ | [modelcontextprotocol/server-slack](https://github.com/modelcontextprotocol/servers) | Official | TS | Messaging, channels, search |
 | **Notion** | [makenotion/notion-mcp-server](https://github.com/notionhq/notion-mcp-server) | ⭐ 800+ | TS | Databases, pages, content management |
 | **Linear** 🎖️ | [linear/mcp-server-linear](https://github.com/linear/linear-mcp-server) | ⭐ 400+ | TS | Issue tracking and project management |
