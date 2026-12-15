@@ -165,6 +165,7 @@ Access the web, scrape content, and search the internet.
 | **Perplexity** | [tanigami/mcp-server-perplexity](https://github.com/tanigami/mcp-server-perplexity) | ⭐ 200+ | Python | Real-time web search with citations |
 | **Apify** 🎖️ | [apify/actors-mcp-server](https://github.com/apify/actors-mcp-server) | ⭐ 300+ | TS | 3,000+ pre-built web scrapers |
 | **Helium** | [connerlambden/helium-mcp](https://github.com/connerlambden/helium-mcp) | New | Python | Real-time news with bias scoring across 5,000+ sources, AI-powered options pricing, and live market data |
+| **SEO MCP** | [CancelYourSaas/seo-mcp](https://github.com/CancelYourSaas/seo-mcp) | New | TS | Search Console, GA4, Bing Webmaster, IndexNow, site crawling and AI-visibility checks |
 | **2s.io** | [2s-io/sdk](https://github.com/2s-io/sdk) | New | TS | Keyless pay-per-call API for agents: 570+ live endpoints — web answers, patents, case law, KYB & sanctions screening, geo, weather, identity crosswalks, plus a chat/image AI gateway. Pays per request in USDC via x402, no signup or API key |
 
 ### 📊 Productivity & Collaboration
@@ -226,6 +227,9 @@ Enhance AI capabilities and integrate with ML platforms.
 | **RunAPI** | [runapi-ai/mcp](https://github.com/runapi-ai/mcp) | New | TS | Run AI image, video, music/audio, text-to-speech, and other model API jobs |
 | **OrkasVideoStudio** | [Orkas-AI/Orkas-VideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) | New | TS | Compose and edit videos through a local MCP server and editable timelines |
 | **Context7** 🎖️ | [upstash/context7](https://github.com/upstash/context7) | ⭐ 500+ | TS | Up-to-date documentation for LLMs |
+| **Hookcut** | [CancelYourSaas/hookcut-mcp](https://github.com/CancelYourSaas/hookcut-mcp) | New | Python | Turns long videos into branded, captioned vertical shorts; your AI picks the moments |
+| **Slidecut** | [CancelYourSaas/slidecut-mcp](https://github.com/CancelYourSaas/slidecut-mcp) | New | Python | Makes TikTok and Instagram photo slideshows; your AI writes the slides |
+| **Publishr** | [CancelYourSaas/publishr-mcp](https://github.com/CancelYourSaas/publishr-mcp) | New | Python | Writes, scores and publishes SEO articles to WordPress, Ghost, Notion and more |
 | **NotFair** | [nowork-studio/NotFair](https://github.com/nowork-studio/NotFair) | ⭐ 2.9k+ | TS | Claude Code agent skills for SEO, Google Ads, and Meta Ads; connects via Google Ads MCP, Meta Ads MCP, Google Search Console MCP, and Google Analytics (GA4) MCP |
 
 ### 📱 Platform-Specific
