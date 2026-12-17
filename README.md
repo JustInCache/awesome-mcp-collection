@@ -111,6 +111,7 @@ Essential tools for software development workflows.
 | Server | Repo | Stars | Lang | Description |
 |--------|------|-------|------|-------------|
 | **GitHub** 🎖️ | [github/github-mcp-server](https://github.com/github/github-mcp-server) | ⭐ 15k+ | TS | **The gold standard.** Full GitHub integration: repos, issues, PRs, Actions, code scanning. OAuth + remote MCP support. |
+| **GitHub-AI-MCP** | [fireaideveloper/GitHub-AI-MCP](https://github.com/fireaideveloper/GitHub-AI-MCP) | | Python | Local Git workflows with snapshot-bound approvals and repository policies |
 | **GitLab** | [modelcontextprotocol/server-gitlab](https://github.com/modelcontextprotocol/servers) | Official | TS | GitLab platform integration for projects, MRs, and CI/CD |
 | **Playwright** 🎖️ | [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp) | ⭐ 11k+ | TS | **Microsoft Official.** Browser automation using accessibility snapshots for reliability |
 | **JetBrains** | [jetbrains/mcpProxy](https://github.com/JetBrains/mcpProxy) | ⭐ 2k+ | TS | Connect to IntelliJ, PyCharm, WebStorm, and all JetBrains IDEs |
