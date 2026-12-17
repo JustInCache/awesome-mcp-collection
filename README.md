@@ -160,6 +160,7 @@ Access the web, scrape content, and search the internet.
 | **Brave Search** 🎖️ | [modelcontextprotocol/server-brave-search](https://github.com/modelcontextprotocol/servers) | Official | TS | Privacy-focused web search |
 | **Exa** 🎖️ | [exa-labs/exa-mcp-server](https://github.com/exa-labs/exa-mcp-server) | ⭐ 1k+ | TS | AI-native web search with semantic understanding |
 | **Firecrawl** | [firecrawl-mcp](https://docs.firecrawl.dev/mcp) | ⭐ 800+ | TS | Web scraping with dynamic content support |
+| **Korean Romanize** | [korean-romanize.pages.dev](https://korean-romanize.pages.dev/home) | New | Remote | Romanize Korean text to the official Revised Romanization; free remote MCP, no key |
 | **Browserbase** 🎖️ | [browserbase/mcp-server-browserbase](https://github.com/browserbase/mcp-server-browserbase) | ⭐ 500+ | TS | Cloud browser automation with stealth mode |
 | **Bright Data** 🎖️ | [luminati-io/brightdata-mcp](https://github.com/luminati-io/brightdata-mcp) | ⭐ 400+ | TS | Enterprise web scraping and data extraction |
 | **Perplexity** | [tanigami/mcp-server-perplexity](https://github.com/tanigami/mcp-server-perplexity) | ⭐ 200+ | Python | Real-time web search with citations |
