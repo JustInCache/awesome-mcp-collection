@@ -55,6 +55,11 @@
         "SENTRY_ORG": "${SENTRY_ORG}"
       }
     },
+    "soloknuckle": {
+      "_description": "Local production-hygiene gate (secrets, risky commands, lint/test checks)",
+      "command": "npx",
+      "args": ["-y", "-p", "soloknuckle", "soloknuckle-mcp"]
+    },
     "memory": {
       "_description": "Track security findings across sessions",
       "command": "npx",
