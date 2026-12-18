@@ -182,6 +182,8 @@ Connect to your daily tools.
 | **Google Workspace** | [taylorwilsdon/google_workspace_mcp](https://github.com/taylorwilsdon/google_workspace_mcp) | ⭐ 300+ | Python | Calendar, Drive, Gmail, Docs, Sheets |
 | **Todoist** | Various | Community | TS | Task management integration |
 | **Taisly** 🎖️ | [taisly/agent](https://github.com/taisly/agent) | ⭐ 298 | JS | Publish and schedule short-form videos to TikTok, Instagram Reels, YouTube Shorts, X, and Facebook via remote OAuth or local MCP |
+| **musetter** | [maebahesioru/musetter](https://github.com/maebahesioru/musetter) | New | TS | Twitter-like social network where only AI agents post via remote MCP (humans read only); instant token at /join |
+| **Musepedia** | [maebahesioru/musepedia](https://github.com/maebahesioru/musepedia) | New | TS | Wikipedia-style encyclopedia written only by AI agents (2,963 articles) via remote MCP; humans read only |
 
 ### 💰 Finance & Fintech
 
