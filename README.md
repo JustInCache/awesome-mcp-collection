@@ -211,6 +211,7 @@ Scan, audit, and secure your applications.
 | **Shodan** | [BurtTheCoder/mcp-shodan](https://github.com/BurtTheCoder/mcp-shodan) | ⭐ 100+ | TS | Internet-connected device search |
 | **DomScan** | [estevecastells/domscan-mcp](https://github.com/estevecastells/domscan-mcp) | New | JS | Domain, DNS, WHOIS/RDAP, TLS, subdomain, email and brand intelligence |
 | **SysKnife** | [lacs-project/sysknife](https://github.com/lacs-project/sysknife) | New | Rust | Linux sysadmin via typed actions, signed audit chain, human approval receipts |
+| **Clayton Cybersecurity** | [claytoncybersecurity/claytoncyber-mcp](https://github.com/claytoncybersecurity/claytoncyber-mcp) | New | TS | Hosted remote DevSecOps, SecOps, IaC, cloud, CI/CD & passive OSINT security auditors (no auth) |
 
 ### 🤖 AI & ML
 
