@@ -571,3 +571,4 @@
 [2026-12-24T14:26:39Z] Scheduled sync completed — repository in clean state
 [2026-12-25T18:59:28Z] Scheduled sync completed — repository in clean state
 [2026-12-25T23:20:32Z] Scheduled sync completed — repository in clean state
+[2026-12-27T02:28:21Z] Dependency snapshot verified — no drift detected
