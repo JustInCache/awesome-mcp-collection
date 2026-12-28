@@ -198,6 +198,7 @@ Handle payments, trading, and financial data.
 | **AgentServices** | [vbkotecha/agentservices](https://github.com/vbkotecha/agentservices) | ⭐ 50+ | Python | 54 crypto/market data services (97 endpoints, 37 MCP tools) with x402 on-chain payments |
 
 | **Dark-Moon** | [ASCIT31/Dark-Moon](https://github.com/ASCIT31/Dark-Moon) | | Py | Autonomous AI pentest for web, API, Active Directory and Kubernetes (GPL-3.0). |
+| **Nyria** | [Nyria-LLC/nyria-mcp](https://github.com/Nyria-LLC/nyria-mcp) | New | Hosted | Send trade alerts to your own broker or a free paper account |
 ### 🔒 Security & DevSecOps
 
 Scan, audit, and secure your applications.
