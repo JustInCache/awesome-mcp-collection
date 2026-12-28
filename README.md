@@ -133,6 +133,7 @@ Deploy, manage, and monitor cloud resources.
 | **Terraform** 🎖️ | [hashicorp/terraform-mcp-server](https://github.com/hashicorp/terraform-mcp-server) | ⭐ 2k+ | Go | **HashiCorp Official.** Registry, providers, modules, IaC generation |
 | **Cloudflare** 🎖️ | [cloudflare/mcp-server-cloudflare](https://github.com/cloudflare/mcp-server-cloudflare) | ⭐ 1k+ | TS | Workers, KV, R2, D1, and edge infrastructure |
 | **Pulumi** 🎖️ | [pulumi/mcp-server](https://github.com/pulumi/mcp-server) | ⭐ 300+ | TS | Infrastructure as Code operations and Cloud API |
+| **Apidly** | [apidly-ltd/apidly-mcp](https://github.com/apidly-ltd/apidly-mcp) | | JS | Price, launch and manage GPU servers; read-only by default |
 
 ### 💾 Databases
 
