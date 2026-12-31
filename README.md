@@ -227,6 +227,7 @@ Enhance AI capabilities and integrate with ML platforms.
 | **OrkasVideoStudio** | [Orkas-AI/Orkas-VideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) | New | TS | Compose and edit videos through a local MCP server and editable timelines |
 | **Context7** 🎖️ | [upstash/context7](https://github.com/upstash/context7) | ⭐ 500+ | TS | Up-to-date documentation for LLMs |
 | **NotFair** | [nowork-studio/NotFair](https://github.com/nowork-studio/NotFair) | ⭐ 2.9k+ | TS | Claude Code agent skills for SEO, Google Ads, and Meta Ads; connects via Google Ads MCP, Meta Ads MCP, Google Search Console MCP, and Google Analytics (GA4) MCP |
+| **Claude Codex MCP** | [x0doit/claude-codex-mcp](https://github.com/x0doit/claude-codex-mcp) | New | JS | Claude ↔ Codex app bridge: images with verified transparency, GIF/APNG, second opinions |
 
 ### 📱 Platform-Specific
 
