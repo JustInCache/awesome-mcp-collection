@@ -167,6 +167,8 @@ Access the web, scrape content, and search the internet.
 | **Helium** | [connerlambden/helium-mcp](https://github.com/connerlambden/helium-mcp) | New | Python | Real-time news with bias scoring across 5,000+ sources, AI-powered options pricing, and live market data |
 | **2s.io** | [2s-io/sdk](https://github.com/2s-io/sdk) | New | TS | Keyless pay-per-call API for agents: 570+ live endpoints — web answers, patents, case law, KYB & sanctions screening, geo, weather, identity crosswalks, plus a chat/image AI gateway. Pays per request in USDC via x402, no signup or API key |
 
+| **Shiqu MCP** | [reenva/shiqu-MCP](https://github.com/reenva/shiqu-MCP) | New | TS | Hosted remote MCP for discovering tech products and rankings; read-only search and product detail tools, no token required |
+
 ### 📊 Productivity & Collaboration
 
 Connect to your daily tools.
